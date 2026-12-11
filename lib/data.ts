@@ -78,23 +78,15 @@ export const PUBLICATIONS: IPublication[] = [
         links: [],
     },
     {
-        title: 'Disentangling Cross-Modal Information Pathways via Mechanistic Interpretability of Multimodal Fusion Models',
-        authors: 'Abrar Rahman Abir, Wahid Al Azad Navid, Sheikh Azizul Hakim',
-        status: 'Manuscript in preparation',
-        year: '2026',
-        // TODO(Navid): one sentence on what you did, e.g. which experiments you ran.
-        contribution: '',
-        links: [],
-    },
-    {
         title: 'DocTalkBN: A Novel Dataset of Expert Telemedicine Conversations in Bengali',
         authors:
             'Anik Saha, Mst. Fahmida Sultana Naznin, Sadatul Islam Sadi, Ananya Shahrin Promi, Wahid Al Azad Navid, Rifat Shahriyar',
-        status: 'Manuscript in preparation',
+        status: 'Preprint',
+        venue: 'arXiv:2608.27110',
         year: '2026',
         // TODO(Navid): one sentence on what you did.
         contribution: '',
-        links: [],
+        links: [{ label: 'arXiv', url: 'https://arxiv.org/abs/2608.27110' }],
     },
     {
         title: 'Bengali-Loop: Community Benchmarks for Long-Form Bangla ASR and Speaker Diarization',
@@ -105,6 +97,15 @@ export const PUBLICATIONS: IPublication[] = [
         year: '2026',
         contribution: '',
         links: [{ label: 'arXiv', url: 'https://arxiv.org/abs/2602.14291' }],
+    },
+    {
+        title: 'Disentangling Cross-Modal Information Pathways via Mechanistic Interpretability of Multimodal Fusion Models',
+        authors: 'Abrar Rahman Abir, Wahid Al Azad Navid, Sheikh Azizul Hakim',
+        status: 'Manuscript in preparation',
+        year: '2026',
+        // TODO(Navid): one sentence on what you did, e.g. which experiments you ran.
+        contribution: '',
+        links: [],
     },
 ];
 
